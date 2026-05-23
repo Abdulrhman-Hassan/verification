@@ -1,0 +1,361 @@
+m255
+K4
+z2
+!s99 nomlopt
+!s11f vlog 2021.1 2021.01, Jan 19 2021
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+Z0 dA:/Spring25/Vweification/Final/F3/Project final
+T_opt
+!s110 1779416787
+V]@TRCHi3d8kXRVoVn]DID2
+04 6 4 work tb_top fast 0
+=1-02004c4f4f50-6a0fbed3-195-715c
+!s124 OEM100
+o-quiet -auto_acc_if_foreign -work work
+Z1 tCvgOpt 0
+n@_opt
+OL;O;2021.1;73
+Yapb_if
+Z2 DXx6 sv_std 3 std 0 22 9oUSJO;AeEaW`l:M@^WG92
+Z3 !s110 1779416781
+!i10b 1
+!s100 HOPnIf?4Y7eU[zl^F5^Re2
+IOZ:5I=Lb3Wn3?m;88DWW@0
+S1
+R0
+Z4 w1779393014
+8tb/apb_if.sv
+Ftb/apb_if.sv
+!i122 3
+L0 14 0
+Z5 VDg1SIo80bB@j0V0VzS_@n1
+Z6 OL;L;2021.1;73
+r1
+!s85 0
+31
+Z7 !s108 1779416781.000000
+Z8 !s107 tb/dut_wrapper.sv|tb/spi_if.sv|tb/apb_if.sv|
+Z9 !s90 -sv|-timescale=1ns/1ps|+acc=rn|+define+SIM|+incdir+.|+incdir+env|+incdir+tb|+incdir+sequences|+incdir+tests|+incdir+assertions|tb/apb_if.sv|tb/spi_if.sv|tb/dut_wrapper.sv|
+!i113 0
+Z10 o-sv -timescale=1ns/1ps +acc=rn -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z11 !s92 -sv -timescale=1ns/1ps +acc=rn +define+SIM +incdir+. +incdir+env +incdir+tb +incdir+sequences +incdir+tests +incdir+assertions -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vapb_master_bfm
+R2
+R3
+!i10b 1
+!s100 2_dLhQ=Q68OGKbTg832<E1
+I^_5026iSfZlH0ZKMWNY::3
+S1
+R0
+R4
+8tb/apb_master_bfm.sv
+Ftb/apb_master_bfm.sv
+!i122 5
+L0 15 52
+R5
+R6
+r1
+!s85 0
+31
+R7
+Z12 !s107 env/../tests/error_injection_test.sv|env/../tests/delay_transfer_test.sv|env/../tests/clk_div_corner_test.sv|env/../tests/interrupt_test.sv|env/../tests/width_coverage_test.sv|env/../tests/mode_coverage_test.sv|env/../tests/w1c_race_test.sv|env/../tests/reg_access_test.sv|env/../tests/loopback_test.sv|env/../tests/fifo_stress_test.sv|env/../tests/randomized_sanity_test.sv|env/../tests/sanity_test.sv|tests/Whole_test.sv|tests/error_injection_test.sv|tests/delay_transfer_test.sv|tests/clk_div_corner_test.sv|tests/interrupt_test.sv|tests/width_coverage_test.sv|tests/mode_coverage_test.sv|tests/w1c_race_test.sv|tests/reg_access_test.sv|tests/loopback_test.sv|tests/fifo_stress_test.sv|tests/randomized_sanity_test.sv|env/../tests/test_utils.sv|tests/sanity_test.sv|env/../sequences/stim_lib.sv|env/../env/coverage.sv|env/../env/ref_model.sv|tests/test_utils.sv|sequences/stim_lib.sv|env/coverage.sv|env/ref_model.sv|tb/tb_top.sv|tb/spi_slave_bfm.sv|tb/apb_master_bfm.sv|assertions/spi_core_sva.sv|assertions/spi_sva.sv|
+Z13 !s90 -sv|-timescale=1ns/1ps|+acc=rn|+define+SIM|+incdir+.|+incdir+env|+incdir+tb|+incdir+sequences|+incdir+tests|+incdir+assertions|assertions/spi_sva.sv|assertions/spi_core_sva.sv|tb/apb_master_bfm.sv|tb/spi_slave_bfm.sv|tb/tb_top.sv|
+!i113 0
+R10
+R11
+R1
+vapb_regfile
+R2
+R3
+!i10b 1
+!s100 PZUKAJ[D4`11^kLdBiSaZ3
+ILTjP[KP@8[RcBMOK_lXRH2
+S1
+R0
+R4
+8rtl/apb_regfile.sv
+Frtl/apb_regfile.sv
+!i122 4
+L0 23 314
+R5
+R6
+r1
+!s85 0
+31
+R7
+Z14 !s107 rtl/spi_master.sv|rtl/apb_regfile.sv|rtl/spi_core.sv|
+Z15 !s90 -sv|-timescale=1ns/1ps|+acc=rn|+define+SIM|+incdir+.|+incdir+env|+incdir+tb|+incdir+sequences|+incdir+tests|+incdir+assertions|+cover=bcestf|rtl/spi_core.sv|rtl/apb_regfile.sv|rtl/spi_master.sv|
+!i113 0
+Z16 !s102 +cover=bcestf
+Z17 o-sv -timescale=1ns/1ps +acc=rn +cover=bcestf -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z18 !s92 -sv -timescale=1ns/1ps +acc=rn +define+SIM +incdir+. +incdir+env +incdir+tb +incdir+sequences +incdir+tests +incdir+assertions +cover=bcestf -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+R1
+vdut_wrapper
+R2
+R3
+!i10b 1
+!s100 nA:32XfBD245kgXga`kWk0
+IUbHdBD6FLS87aJ9NTgX?B0
+S1
+R0
+R4
+8tb/dut_wrapper.sv
+Ftb/dut_wrapper.sv
+!i122 3
+L0 41 24
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R1
+vspi_core
+R2
+R3
+!i10b 1
+!s100 ?6g;4ejdT8oPza7:hR>_m1
+Ik8TabaC9;lU1=Z?g:6k]S2
+S1
+R0
+R4
+8rtl/spi_core.sv
+Frtl/spi_core.sv
+!i122 4
+L0 19 247
+R5
+R6
+r1
+!s85 0
+31
+R7
+R14
+R15
+!i113 0
+R16
+R17
+R18
+R1
+vspi_core_sva
+R2
+R3
+!i10b 1
+!s100 bjBV7Gg1@1JkZmP6n0_@J2
+IjjCITUV`BgZB9BXTZWC0V1
+S1
+R0
+w1779408927
+8assertions/spi_core_sva.sv
+Fassertions/spi_core_sva.sv
+!i122 5
+L0 3 698
+R5
+R6
+r1
+!s85 0
+31
+R7
+R12
+R13
+!i113 0
+R10
+R11
+R1
+Yspi_if
+R2
+R3
+!i10b 1
+!s100 1G@IMXBm?o5S2ScPMW`942
+IDJ;@Ezjb93];>JkB=C4_a3
+S1
+R0
+R4
+8tb/spi_if.sv
+Ftb/spi_if.sv
+!i122 3
+L0 13 0
+R5
+R6
+r1
+!s85 0
+31
+R7
+R8
+R9
+!i113 0
+R10
+R11
+R1
+vspi_master
+R2
+R3
+!i10b 1
+!s100 oE@T_YN<4`iPil9FDlYPD0
+I2gdZl9Be3X60ez2GBlEMY3
+S1
+R0
+R4
+8rtl/spi_master.sv
+Frtl/spi_master.sv
+!i122 4
+L0 26 123
+R5
+R6
+r1
+!s85 0
+31
+R7
+R14
+R15
+!i113 0
+R16
+R17
+R18
+R1
+vspi_slave_bfm
+R2
+R3
+!i10b 1
+!s100 FIUnh:[7;lD6nCnJBN^JN2
+InSDKng0mJ::^SdC]ida6f2
+S1
+R0
+R4
+8tb/spi_slave_bfm.sv
+Ftb/spi_slave_bfm.sv
+!i122 5
+L0 12 135
+R5
+R6
+r1
+!s85 0
+31
+R7
+R12
+R13
+!i113 0
+R10
+R11
+R1
+vspi_sva
+R2
+R3
+!i10b 1
+!s100 HPYFF0Q7=JlHW:_Z_;3JJ0
+IiE_Q>OT8d2B^K[ZZz7FVM1
+S1
+R0
+w1779405401
+8assertions/spi_sva.sv
+Fassertions/spi_sva.sv
+!i122 5
+L0 13 897
+R5
+R6
+r1
+!s85 0
+31
+R7
+R12
+R13
+!i113 0
+R10
+R11
+R1
+vtb_top
+R2
+DXx4 work 14 tb_top_sv_unit 0 22 UC=Nn6I`BnY=QUR@`];cI2
+R3
+R5
+r1
+!s85 0
+!i10b 1
+!s100 =cgE;cL8@VM3Ko4LOmD@G2
+IXQejX=gJD]@5lZF9K9YgQ2
+!s105 tb_top_sv_unit
+S1
+R0
+Z19 w1779409269
+Z20 8tb/tb_top.sv
+Z21 Ftb/tb_top.sv
+!i122 5
+L0 35 196
+R6
+31
+R7
+R12
+R13
+!i113 0
+R10
+R11
+R1
+Xtb_top_sv_unit
+R2
+R3
+VUC=Nn6I`BnY=QUR@`];cI2
+r1
+!s85 0
+!i10b 1
+!s100 i_[1hjL@JdzGlDS6dA69W0
+IUC=Nn6I`BnY=QUR@`];cI2
+!i103 1
+S1
+R0
+R19
+R20
+R21
+Fenv/ref_model.sv
+Fenv/coverage.sv
+Fsequences/stim_lib.sv
+Ftests/test_utils.sv
+Fenv/../env/ref_model.sv
+Fenv/../env/coverage.sv
+Fenv/../sequences/stim_lib.sv
+Ftests/sanity_test.sv
+Fenv/../tests/test_utils.sv
+Ftests/randomized_sanity_test.sv
+Ftests/fifo_stress_test.sv
+Ftests/loopback_test.sv
+Ftests/reg_access_test.sv
+Ftests/w1c_race_test.sv
+Ftests/mode_coverage_test.sv
+Ftests/width_coverage_test.sv
+Ftests/interrupt_test.sv
+Ftests/clk_div_corner_test.sv
+Ftests/delay_transfer_test.sv
+Ftests/error_injection_test.sv
+Ftests/Whole_test.sv
+Fenv/../tests/sanity_test.sv
+Fenv/../tests/randomized_sanity_test.sv
+Fenv/../tests/fifo_stress_test.sv
+Fenv/../tests/loopback_test.sv
+Fenv/../tests/reg_access_test.sv
+Fenv/../tests/w1c_race_test.sv
+Fenv/../tests/mode_coverage_test.sv
+Fenv/../tests/width_coverage_test.sv
+Fenv/../tests/interrupt_test.sv
+Fenv/../tests/clk_div_corner_test.sv
+Fenv/../tests/delay_transfer_test.sv
+Fenv/../tests/error_injection_test.sv
+!i122 5
+L0 50 0
+R6
+31
+R7
+R12
+R13
+!i113 0
+R10
+R11
+R1

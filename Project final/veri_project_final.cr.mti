@@ -1,0 +1,249 @@
+{D:/Projects files/Veri Project Description/Project final/tests/reg_access_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/reg_access_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package reg_access_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/fifo_stress_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/fifo_stress_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package fifo_stress_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/rtl/apb_regfile.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/rtl/apb_regfile.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module apb_regfile
+
+Top level modules:
+	apb_regfile
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/sanity_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/sanity_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package sanity_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/env/coverage.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/env/coverage.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package coverage_sv_unit
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/width_coverage_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/width_coverage_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package width_coverage_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/delay_transfer_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/delay_transfer_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package delay_transfer_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tb/tb_top.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tb/tb_top.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package tb_top_sv_unit
+** Warning: env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+-- Compiling module tb_top
+
+Top level modules:
+	tb_top
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/error_injection_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/error_injection_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package error_injection_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/clk_div_corner_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/clk_div_corner_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package clk_div_corner_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/randomized_sanity_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/randomized_sanity_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package randomized_sanity_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/env/ref_model.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/env/ref_model.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package ref_model_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tb/apb_if.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tb/apb_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface apb_if
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tb/apb_master_bfm.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tb/apb_master_bfm.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module apb_master_bfm
+
+Top level modules:
+	apb_master_bfm
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tb/spi_slave_bfm.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tb/spi_slave_bfm.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module spi_slave_bfm
+
+Top level modules:
+	spi_slave_bfm
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/Whole_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/Whole_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package Whole_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/rtl/spi_master.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/rtl/spi_master.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module spi_master
+
+Top level modules:
+	spi_master
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/ral_hw_reset_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/ral_hw_reset_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package ral_hw_reset_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/mode_coverage_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/mode_coverage_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package mode_coverage_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tb/dut_wrapper.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tb/dut_wrapper.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module dut_wrapper
+
+Top level modules:
+	dut_wrapper
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/test_utils.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/test_utils.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package test_utils_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/loopback_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/loopback_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package loopback_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/rtl/spi_core.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/rtl/spi_core.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module spi_core
+
+Top level modules:
+	spi_core
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/interrupt_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/interrupt_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package interrupt_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tests/w1c_race_test.sv} {2 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tests/w1c_race_test.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package w1c_race_test_sv_unit
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(113): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(542): (vlog-2875) Task "reset" is being called in function "new".
+** Warning: D:/Projects files/Veri Project Description/Project final/tests/../env/ref_model.sv(848): (vlog-2875) Task "reset" is being called in function "new".
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/sequences/stim_lib.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/sequences/stim_lib.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling package stim_lib_sv_unit
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/tb/spi_if.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/tb/spi_if.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling interface spi_if
+
+Top level modules:
+	--none--
+
+} {} {}} {D:/Projects files/Veri Project Description/Project final/assertions/spi_core_sva.sv} {1 {vlog -work work -vopt -sv -stats=none {D:/Projects files/Veri Project Description/Project final/assertions/spi_core_sva.sv}
+QuestaSim-64 vlog 2021.1 Compiler 2021.01 Jan 19 2021
+-- Compiling module spi_core_sva
+
+Top level modules:
+	spi_core_sva
+
+} {} {}}

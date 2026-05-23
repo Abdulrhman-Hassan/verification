@@ -1,0 +1,124 @@
+# vsim -quiet -c work.tb_top -coverage -do "coverage save -onexit cov_Whole_test_5.ucdb; run -all; quit -f" "+TESTNAME=Whole_test" "+UVM_TESTNAME=Whole_test" "+SEED=5" 
+# Start time: 05:28:36 on May 22,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2021.1 win64 Jan 19 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# coverage save -onexit cov_Whole_test_5.ucdb
+#  run -all
+# [COVERAGE_INFO] coverage collector active for TESTNAME=Whole_test
+# [COVERAGE_INFO] cg_sanity active
+# [COVERAGE_INFO] cg_randomized active
+# [COVERAGE_INFO] cg_fifo_stress active
+# [COVERAGE_INFO] cg_error_injection active
+# [COVERAGE_INFO] cg_mode_coverage active
+# [COVERAGE_INFO] cg_width_coverage active
+# [COVERAGE_INFO] cg_interrupt active
+# [COVERAGE_INFO] cg_reg_access active
+# [COVERAGE_INFO] cg_w1c_race active
+# [INFO] Starting test: Whole_test
+# [INFO] Whole_test: starting full single-simulation regression
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: sanity_test
+# ============================================================
+# [INFO] sanity_test: starting
+# [INFO] sanity_test: finished, errors=0
+# [TEST_PASSED] sanity_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: reg_access_test
+# ============================================================
+# [INFO] reg_access_test: starting
+# [INFO] reg_access_test: finished, errors=0
+# [TEST_PASSED] reg_access_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: loopback_test
+# ============================================================
+# [INFO] loopback_test: starting
+# [INFO] loopback_test: finished, errors=0
+# [TEST_PASSED] loopback_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: mode_coverage_test
+# ============================================================
+# [INFO] mode_coverage_test: starting
+# [INFO] mode_coverage_test: finished, errors=0
+# [TEST_PASSED] mode_coverage_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: width_coverage_test
+# ============================================================
+# [INFO] width_coverage_test: starting
+# [INFO] width_coverage_test: finished, errors=0
+# [TEST_PASSED] width_coverage_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: clk_div_corner_test
+# ============================================================
+# [INFO] clk_div_corner_test: starting
+# [INFO] clk_div_corner_test: finished, errors=0
+# [TEST_PASSED] clk_div_corner_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: delay_transfer_test
+# ============================================================
+# [INFO] delay_transfer_test: starting
+# [INFO] delay_transfer_test: finished, errors=0
+# [TEST_PASSED] delay_transfer_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: fifo_stress_test
+# ============================================================
+# [INFO] fifo_stress_test: starting
+# [INFO] fifo_stress_test: finished, errors=0
+# [TEST_PASSED] fifo_stress_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: interrupt_test
+# ============================================================
+# [INFO] interrupt_test: starting
+# [INFO] interrupt_test: finished, errors=0
+# [TEST_PASSED] interrupt_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: error_injection_test
+# ============================================================
+# [INFO] error_injection_test: starting
+# [INFO] error_injection_test: finished, errors=0
+# [TEST_PASSED] error_injection_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: randomized_sanity_test
+# ============================================================
+# [INFO] randomized_sanity_test: starting
+# [INFO] randomized_sanity_test: finished, errors=0
+# [TEST_PASSED] randomized_sanity_test
+# 
+# ============================================================
+# [ALL_TESTS] Starting subtest: w1c_race_test
+# ============================================================
+# [INFO] w1c_race_test: starting
+# [INFO] w1c_race_test: finished, errors=0
+# [TEST_PASSED] w1c_race_test
+# 
+# ============================================================
+# [ALL_TESTS] Finished all tests, total_errors=0 scoreboard=0 sva=0
+# ============================================================
+# [TEST_PASSED] Whole_test
+# ** Note: $finish    : tb/tb_top.sv(221)
+#    Time: 408035 ns  Iteration: 1  Instance: /tb_top
+# End time: 05:28:49 on May 22,2026, Elapsed time: 0:00:13
+# Errors: 0, Warnings: 0
